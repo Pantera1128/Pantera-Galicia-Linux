@@ -1,0 +1,2 @@
+# Pantera-Galicia-Linux
+.N.
